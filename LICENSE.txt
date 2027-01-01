@@ -1,0 +1,47 @@
+Floaty licence
+
+© 2027 Devanand Asai. All rights reserved.
+
+In short: Floaty is free to use, at home and at work. It is not open source.
+
+By using Floaty you agree to these terms.
+
+1. What you may do. You may download Floaty from an official source and use
+   it, free of charge, on any number of devices, for personal or work use.
+   The official sources are:
+   - https://github.com/Cinder7832/Floaty
+   - https://cinder7832.github.io/Floaty-Website/
+   - Breeze Client (https://github.com/Cinder7832/Breeze-Client)
+   A package manager, such as winget or Scoop, may list Floaty if it
+   downloads the unmodified file from an official source.
+
+2. What you may not do. Without written permission from the copyright owner
+   you may not:
+   - sell or rent Floaty, or charge for access to it;
+   - re-upload it, or give out copies of it or include it in something else;
+   - change it, or make something else based on it;
+   - decompile, disassemble or reverse engineer it;
+   - remove its copyright or licence notices, or pass it off as your own.
+   To share Floaty, share a link to an official source.
+
+3. Your legal rights. Nothing in this licence takes away a right that the law
+   says cannot be taken away, including rights you have as a consumer and any
+   right to back up, study or decompile software.
+
+4. Other people's work. Floaty includes icons and software libraries made by
+   others. They are covered by their own licences, listed in
+   THIRD-PARTY-LICENSES.txt, and this licence does not limit those.
+
+5. No warranty. Floaty is provided "as is", without warranty of any kind,
+   express or implied, as far as the law allows.
+
+6. Liability. As far as the law allows, the copyright owner is not liable for
+   any loss or damage arising from Floaty or its use. Nothing here excludes
+   liability for death or personal injury caused by negligence, for fraud, or
+   for anything else that cannot be excluded by law.
+
+7. Ending and changes. Your permission to use Floaty ends if you break these
+   terms. Later versions may come with different terms; a version you already
+   have keeps the terms it came with.
+
+All rights not given here are reserved.

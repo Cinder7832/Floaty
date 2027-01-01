@@ -1,0 +1,13 @@
+{
+  "projects": [
+    { "name": "Breeze Client", "links": [
+      { "text": "Website", "url": "https://cinder7832.github.io/Breeze-Client-Website/" },
+      { "text": "GitHub", "url": "https://github.com/Cinder7832/Breeze-Client" } ] },
+    { "name": "Dailied", "links": [
+      { "text": "Website", "url": "https://cinder7832.github.io/Dailied/" },
+      { "text": "GitHub", "url": "https://github.com/Cinder7832/Dailied" } ] },
+    { "name": "Floaty", "links": [
+      { "text": "Website", "url": "https://cinder7832.github.io/Floaty-Website/" },
+      { "text": "GitHub", "url": "https://github.com/Cinder7832/Floaty" } ] }
+  ]
+}
