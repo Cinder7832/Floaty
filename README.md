@@ -1,23 +1,23 @@
 # Floaty
 
 Floaty is a Dynamic Island for Windows 11: a small pill at the top centre of
-your screen that shows the time and reshapes itself for what is going on,
-such as music, a volume change or a timer. It is one small exe with nothing
+your screen that reshapes itself for what is going on, such as music, a volume
+change or a timer, and opens into pages for your files, clipboard, search,
+reminders and more. It is one small exe with nothing
 to install.
 
 ## Download
 
-The first version is not out yet. These links start working when it is.
-
-| Your PC | Download |
-| --- | --- |
-| Most PCs (Intel or AMD) | [floaty-x64.exe](https://github.com/Cinder7832/Floaty/releases/latest/download/floaty-x64.exe) |
-| ARM PCs (Snapdragon) | [floaty-arm64.exe](https://github.com/Cinder7832/Floaty/releases/latest/download/floaty-arm64.exe) |
-
-Not sure which? Open Settings > System > About and look at "System type".
+**[Download Floaty.exe](https://github.com/Cinder7832/Floaty/releases/latest/download/Floaty.exe)**
+for Windows 11 on Intel and AMD PCs. There is no version for ARM PCs
+(Snapdragon) yet.
 
 Put the exe somewhere it can stay, such as a `Floaty` folder in your
-Documents, then double-click it. Floaty needs Windows 11.
+Documents, then double-click it. Point at the island to open it.
+
+Floaty starts with Windows from then on. To stop that, switch off **Start with
+Windows** in Settings > Behaviour. If you move the exe later, switch it on
+again there.
 
 Older versions and what changed in each are on the
 [Releases page](https://github.com/Cinder7832/Floaty/releases).
@@ -32,7 +32,7 @@ unsigned download. It is not a sign that something was found in the file.
 To run it, choose **More info**, then **Run anyway**.
 
 If you want to check the file first, each release has a `SHA256SUMS` file.
-In PowerShell, `Get-FileHash floaty-x64.exe` should print the same value.
+In PowerShell, `Get-FileHash Floaty.exe` should print the same value.
 
 On PCs with Smart App Control turned on, Windows may block unsigned apps
 with no option to run them. Floaty cannot work around that.
@@ -43,41 +43,53 @@ with no option to run them. Floaty cannot work around that.
 | --- | --- |
 | Point at the island | Expand it |
 | Click the island | Expand it straight away |
-| Click the icons beside the open island | Switch between Now playing and Today |
+| Click the icons beside the open island | Switch between pages, such as Now playing, Today, Clock, Shelf and Search |
 | Drag the float, or press along the water | Go to that point in the track |
-| Click the tray icon | Open Settings |
+| Click the gear at the top right of any page | Open Settings |
+| Click the tray icon | Open the island, or close it |
+| Drag files onto the island | Keep them on the Shelf |
+| Hold Alt and drag the island | Move it anywhere, on any display |
+| Press Ctrl+Alt+H, in any app | Hide the island, or show it again |
 | Right-click something on a page, such as a copied item or a file | Open a menu of what can be done with it |
 | Right-click the island anywhere else, or the tray icon | Open Floaty's menu |
 
 What it shows:
 
-- **Now playing.** Music or video from any app, with artwork, the song as
-  water with a float where you are, and
-  previous, play and next.
-- **Volume and brightness.** Changing either fills the island to that level.
-  While the island is open, an upright slider for each sits beside it.
-  Click the speaker to mute. The round button under each opens a list: the
-  volume of each app, or the brightness of every monitor, which can be
-  linked to move together.
-- **Status notices.** Charger connected, battery low, Caps Lock, a new audio
-  device, microphone or camera in use. A small droplet stays beside the
-  island for as long as the microphone or camera is in use.
-- **Timer and stopwatch**, on a page of their own. Set any time on the
-  wheels, or time something and mark laps. A finished timer
-  stays until you press Stop or +1 min.
-- **Today.** The time with its seconds, the date and this month's calendar.
-- **Wallpapers**, on a tab of the Shortcuts page. Up to ten of your own
-  pictures, each a click away. Nothing is downloaded.
+- **Now playing.** Music or video from any app, with artwork, synced lyrics for
+  music apps, and the song as water with a float you can drag.
+- **Today.** The time, this month's calendar and the weather, with reminders you
+  type as you would say them ("call mum at 6pm"). Paste a private calendar link
+  to see events from Google Calendar, Outlook or Todoist.
+- **Clock.** Up to three timers at once, a stopwatch with laps, and up to three
+  alarms. Alarms and reminders ring only while Floaty is running and the PC is
+  awake; any you miss are shown afterwards.
+- **Shelf.** Drop files on the island and drag them out again later. Convert
+  pictures, sound, video and PDFs without uploading them.
+- **Clipboard.** The last 50 things you copied, to find, pin and paste.
+- **Search.** Apps, files, Windows settings and what Floaty holds, from one
+  field, even with a typo.
+- **Shortcuts.** Up to 12 apps, files, folders or web pages as tiles, with a tab
+  for up to ten of your own wallpapers.
+- **Notes.** Short notes, kept in a plain text file.
+- **Devices.** What is connected to your PC, Bluetooth battery levels, and how
+  long each app has been in front.
+- **Stats.** Processor, memory, network, disk and graphics figures. It starts
+  empty: choose what it shows in Settings > Features.
+- **Volume and brightness.** Sliders beside the open island, with a list under
+  each for the volume of each app and the brightness of every monitor that
+  allows it.
+- **Notices.** Charging, low battery, Caps Lock, drives, a lost connection, and
+  the microphone or camera in use. Click the microphone to mute it.
 
 Floaty only takes keyboard focus when you ask it to, stays out of Alt-Tab, and lets clicks
 beside the pill through to the window underneath.
 
 ## Settings
 
-Click the tray icon, or right-click the island and choose **Settings**.
-You can change the background (glass, blurred wallpaper or solid), how
-see-through it is, motion, which display it sits on, what happens when an
-app is full screen, which notices appear, and whether Floaty starts with
+Click the gear on any page, or right-click the island and choose **Settings**.
+You can change what the island shows at rest, its colours, how see-through it
+is, its font, size, shape and position, what happens when an app is full
+screen, which features and notices are on, and whether Floaty starts with
 Windows. Changes apply straight away.
 
 The island's colours are yours to pick, and a colour you pick is drawn
@@ -104,6 +116,9 @@ each has a switch under Settings > Features:
   music app plays to LRCLIB (`lrclib.net`).
 - **Search** has a last row that opens your browser on Google with what you
   typed, only when you choose that row.
+
+**Calendar links** is off until you switch it on. It then fetches your calendar
+from Google, Microsoft or Todoist, using the private link you paste.
 
 With no internet Floaty shows the last weather and calendar events it had, with
 their age, and asks again when the connection is back. To do that after a
@@ -135,13 +150,14 @@ kept.
 
 ## Uninstalling
 
-1. If you turned on **Start with Windows**, turn it off first (in Settings
-   or the right-click menu).
+1. Turn off **Start with Windows**, which is on unless you changed it (in
+   Settings > Behaviour or the tray icon's right-click menu).
 2. Right-click the tray icon and choose **Quit Floaty**.
 3. Delete the exe.
 4. Delete the folders `%APPDATA%\Floaty`, with your settings, and
-   `%LOCALAPPDATA%\Floaty`, with your screen time, calendar links and the last
-   weather and events.
+   `%LOCALAPPDATA%\Floaty`, with your screen time, calendar links, the last
+   weather and events, what you pinned on the Clipboard page, and your timers,
+   Shelf and unfinished notes.
 
 Floaty puts nothing anywhere else.
 
